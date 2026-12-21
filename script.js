@@ -1,10 +1,11 @@
 function makeid(l) {
-  let arr=[];
+	let chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
+	  let ans=[];
 	for(let i=0;i<l;i++){
-		let ascii=Math.floor((Math.random()+30)*50);
-		arr.push(String.fromCharCode(ascii));
+		let index=Math.floor(Math.random()*chars.length);
+		ans+=chars[index]
 	}
-    console.log(arr);
+    return ans;
 }
 
 
