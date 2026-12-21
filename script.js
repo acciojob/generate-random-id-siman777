@@ -1,6 +1,6 @@
 function makeid(l) {
 	let chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
-	  let ans=[];
+	  let ans="";
 	for(let i=0;i<l;i++){
 		let index=Math.floor(Math.random()*chars.length);
 		ans+=chars[index]
